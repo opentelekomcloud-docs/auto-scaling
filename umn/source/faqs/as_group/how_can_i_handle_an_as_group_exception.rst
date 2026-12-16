@@ -7,7 +7,7 @@ How Can I Handle an AS Group Exception?
 
 The handling method depends on the reported possible cause.
 
--  Issue description: Insufficient ECS, EVS disk or EIP quota.
+-  Issue description: Insufficient ECS, EVS disk, or EIP quota.
 
    Possible cause: insufficient quota
 
@@ -24,12 +24,6 @@ The handling method depends on the reported possible cause.
    Possible cause: The ELB service encounters an exception or resources have been deleted.
 
    Handling method: Wait until the ELB service recovers, or modify load balance parameters in the AS group, and then enable the AS group.
-
--  Issue description: The number of backend ECSs that you add to the ELB listener exceeds the upper limit.
-
-   Possible cause: If classical load balancer is used by an AS group, instances added to the AS group are automatically added to the ELB listener. A maximum of 300 backend ECSs can be added to an ELB listener.
-
-   Handling method: Remove the backend ECSs that are both not required and not in the AS group from the listener. Then enable the AS group.
 
 -  Issue description: The image used by the AS configuration, the flavor, or the key pair does not exist.
 
@@ -75,7 +69,7 @@ The handling method depends on the reported possible cause.
 
 -  Issue description: The flavor defined in the AS configuration is unavailable.
 
-   Handling method: Change specifications by creating an AS configuration as prompted by the error message and use this AS configuration for the AS group. Then enable the AS group.
+   Handling method: Change specifications by creating a new AS configuration based on the error message and apply the new AS configuration to the AS group. Then enable the AS group again.
 
 -  Issue description: The selected AS configuration cannot be used by the AS group.
 

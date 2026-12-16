@@ -7,7 +7,7 @@ What Is the Expected Number of Instances?
 
 The expected number of instances refers to the number of ECS instances that are expected to run in an AS group. It is between the minimum number of instances and the maximum number of instances. You can manually change the expected number of instances or change it based on the scheduled, periodic, or alarm policies.
 
-You can set this parameter when creating an AS group. If this value is greater than 0, a scaling action is performed to add the required number of instances after the AS group is created. You can also change this value manually or by scaling policies after the AS group is created.
+You can set this parameter when creating an AS group. If this value is greater than 0, a scaling action is performed to add the required number of ECS instances after the AS group is created. You can also change this value manually or by scaling policies after the AS group is created.
 
 If you manually change this value, the current number of instances will be inconsistent with the expected number, and a scaling action will be performed to bring the number of instances in line with the expected number.
 
