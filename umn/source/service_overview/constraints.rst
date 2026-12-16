@@ -10,7 +10,7 @@ Function Restrictions
 
 AS has the following restrictions:
 
--  Only applications that are stateless and horizontally scalable can run on instances in an AS group.
+-  Only applications that are stateless and horizontally scalable can run on ECS instances in an AS group.
 
    .. note::
 
@@ -26,7 +26,7 @@ AS has the following restrictions:
 
          Stateful transactions are performed repeatedly, such as online banking or e-mail, which are performed in the context of previous transactions.
 
--  AS can release ECS instances in an AS group automatically, so the instances cannot be used to save application status information (such as session statuses) or related data (such as database data and logs). If the application status or related data must be saved, you can store the information on separate servers.
+-  AS can release ECS instances in an AS group automatically, so the ECS instances cannot be used to save application status information (such as session statuses) or related data (such as database data and logs). If the application status or related data must be saved, you can store the information on separate servers.
 
 -  AS does not support capacity expansion or deduction of instance vCPUs and memory.
 
@@ -36,7 +36,7 @@ AS has the following restrictions:
 
    .. note::
 
-      If the Cloud Eye administrator is not available, you can only use an existing alarm to create an alarm policy. If the ELB administrator is not available, you can still use existing load balancers.
+      If the CES Administrator role is not available, you cannot create alarm rules, but you can use existing alarm rules to create alarm-based scaling policies. If the ELB Administrator role is not available, you can only use existing load balancers.
 
 Quotas
 ------

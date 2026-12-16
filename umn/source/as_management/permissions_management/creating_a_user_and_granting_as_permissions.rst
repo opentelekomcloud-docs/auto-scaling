@@ -10,11 +10,11 @@ Scenarios
 
 `IAM <https://docs.otc.t-systems.com/usermanual/iam/iam_01_0026.html>`__ can help you implement fine-grained permissions control over your AS resources. With IAM, you can:
 
--  Create IAM users for employees based on your enterprise's organizational structure. Each IAM user will have their own security credentials for accessing AS resources.
+-  Create IAM users in your account for personnel based on your enterprise's organizational structure. Each IAM user has their own security credentials for accessing AS resources.
 -  Grant users only the permissions required to perform a given task based on their job responsibilities.
--  Use `IAM <https://docs.otc.t-systems.com/usermanual/iam/iam_01_0026.html>`__ to entrust an account or cloud service to perform efficient O&M on your AS resources.
+-  Use `IAM <https://docs.otc.t-systems.com/usermanual/iam/iam_01_0026.html>`__ to entrust an account or a cloud service to perform efficient O&M on your AS resources.
 
-If your account does not require individual IAM users, skip this section.
+If your account does not require individual IAM users, you can skip this section.
 
 This section describes the procedure for granting permissions. :ref:`Figure 1 <as_07_0102__fig1515164216142>` shows the process flow.
 
@@ -45,7 +45,7 @@ Process Flow
 
 #. `Log in <https://docs.otc.t-systems.com/usermanual/iam/iam_01_0032.html>`__ and verify permissions.
 
-   Log in to the AS console as the created user, and verify the user's permissions for AS.
+   Log in to the management console as the IAM user, switch to the authorized region, and verify the permissions.
 
-   -  Choose **Service List** > **Auto Scaling**. Then, click **Create AS Group** on the AS console. If a message appears indicating that you have insufficient permissions to perform the operation, the ASReadOnlyAccess policy is in effect.
-   -  Choose another in the **Service List**. If a message appears indicating that you have insufficient permissions to access the service, the ASReadOnlyAccess policy is in effect.
+   -  Choose **Service List** > **Auto Scaling**. Click **Create AS Group** in the upper right corner. If a message appears indicating that you have insufficient permissions to perform the operation, the ASReadOnlyAccess policy is in effect.
+   -  Choose any other service from the service list. If a message appears indicating that you have insufficient permissions to access the service, the ASReadOnlyAccess policy is in effect.

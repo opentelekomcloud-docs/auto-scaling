@@ -22,7 +22,7 @@ AS adds ECS instances and increases bandwidths for your applications when the ac
 
    -  Dynamic scaling
 
-      Dynamic scaling allows scale resources in response to changing demand using alarm-based policies. For details, see :ref:`Dynamic Scaling <as_04_0101>`.
+      Dynamic scaling allows resource scaling in response to changing demand using alarm-based policies. For details, see :ref:`Dynamic Scaling <as_04_0101>`.
 
    -  Scheduled scaling
 
@@ -75,7 +75,7 @@ AS adds ECS instances and increases bandwidths for your applications when the ac
 
    For example, you can use an alarm-based policy to regulate the bandwidth for a livestreaming website.
 
-   For a livestreaming website, service load is difficult to predict. In this example, the bandwidth needs to be dynamically adjusted between 10 Mbit/s and 30 Mbit/s based on metrics such as outbound traffic and inbound traffic. AS can automatically adjust the bandwidth to meet requirements. You just need to select the relevant EIP and create two alarm policies. One policy is to increase the bandwidth by 2 Mbit/s when the outbound traffic is greater than *X* bytes, with the limit set to 30 Mbit/s. The other policy is to decrease the bandwidth by 2 Mbit/s when the outbound traffic is less than *X* bytes, with the limit set to 10 Mbit/s.
+   For a livestreaming website, service load is difficult to predict. In this example, the bandwidth needs to be dynamically adjusted between 10 Mbit/s and 30 Mbit/s based on metrics such as outbound traffic and inbound traffic. AS can automatically adjust the bandwidth to meet requirements. You just need to select the relevant EIPand create two alarm policies. One policy is to increase the bandwidth by 2 Mbit/s when the outbound traffic is greater than *X* bytes, with the limit set to 30 Mbit/s. The other policy is to decrease the bandwidth by 2 Mbit/s when the outbound traffic is less than *X* bytes, with the limit set to 10 Mbit/s.
 
 -  Evenly Distributing Instances by AZ
 
@@ -117,7 +117,7 @@ AS enables you to use ECS instances and bandwidths on demand by automatically sc
 Higher Availability
 -------------------
 
-AS ensures that you always have the right amount of resources available to handle the fluctuating load of your applications.
+AS ensures that you always have the right number of resources available to handle the fluctuating load of your applications.
 
 **Using ELB with AS**
 

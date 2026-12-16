@@ -8,21 +8,21 @@ Why Can't I Use a Key File to Log In to an ECS?
 Issue Description
 -----------------
 
-When I used a key file to attempt to log in to an instance in an AS group, the login failed.
+When you used a key file to attempt to log in to an ECS instance in an AS group, the login failed.
 
 Possible Causes
 ---------------
 
 The image specified in the AS configuration of the AS group is a private image, on which Cloud-Init has not been installed.
 
-In this case, it would not be possible to customize the ECS configuration. As a result, you can log in to the ECS only using the original image password or key pair.
+In this case, user data cannot be injected into the ECS. You can only log in to the ECS using the password or key pair specified in the image.
 
 Handling Method
 ---------------
 
 #. Check whether the ECS needs to be logged in to.
 
-   -  If yes, use the original image password or key pair to log in to this ECS.
+   -  If yes, use the image password or key pair to log in to this ECS.
 
       The original image password or key pair is the OS password or key pair configured when the private image was created.
 
@@ -36,4 +36,4 @@ Handling Method
 
    Make sure that Cloud-Init or Cloudbase-Init has been installed on the image specified in the new AS configuration. For how to install Cloud-Init or Cloudbase-Init, see *Image Management Service User Guide*.
 
-After the AS configuration is changed, you can use the key file to log in to the new ECSs that are added to the AS group during scaling actions. You do not need to use the original image password or key pair to log in to these new ECSs anymore.
+After the AS configuration is changed, you can use the key file to log in to the new ECS instances that are added to the AS group during scaling actions. You do not need to use the image password or key pair to log in to these new ECS instances anymore.

@@ -20,7 +20,7 @@ For operation details, see `Creating a Custom Policy <https://docs.otc.t-systems
 Example Custom Policies
 -----------------------
 
--  Example 1: Allowing users to remove instances from an AS group and create AS configurations
+-  Example 1: Grant permissions to remove instances from AS groups and create AS configurations.
 
    .. code-block::
 
@@ -37,7 +37,7 @@ Example Custom Policies
             ]
       }
 
--  Example 2: Denying AS group deletion
+-  Example 2: Grant permissions to deny AS group deletion.
 
    A policy with only "Deny" permissions must be used together with other policies. If the permissions assigned to a user contain both "Allow" and "Deny", the "Deny" permissions take precedence over the "Allow" permissions.
 

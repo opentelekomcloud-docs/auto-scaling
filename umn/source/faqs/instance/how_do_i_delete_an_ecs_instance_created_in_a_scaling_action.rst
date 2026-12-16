@@ -26,7 +26,7 @@ Method 2
 #. Under **Computing**, click **Auto Scaling**. In the navigation pane on the left, choose **Instance Scaling**.
 #. Click the AS group name on the **AS Groups** page.
 #. On the AS group details page, click the **AS Policies** tab.
-#. Click **Add AS Policy**. In the displayed **Add AS Policy** dialog box, add an as policy to remove instances as needed or maintain a specified number of instances.
+#. Click **Add AS Policy**. In the displayed **Add AS Policy** dialog box, add an AS policy to remove ECS instances as needed or maintain a specified number of instances.
 
 Method 3
 

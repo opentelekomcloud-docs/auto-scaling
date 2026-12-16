@@ -5,7 +5,7 @@
 What Are Restrictions on Using AS?
 ==================================
 
-Only applications that are stateless and horizontally scalable can run on instances in an AS group. ECS instances in an AS group can be released automatically by AS, so they cannot be used to save application status information (such as session statuses) or related data (such as database data and logs).
+Only applications that are stateless and horizontally scalable can run on ECS instances in an AS group. ECS instances in an AS group can be released automatically by AS, so the ECS instances cannot be used to save application status information (such as session statuses) or related data (such as database data and logs).
 
 If the application status or related data must be saved, you can store the information on separate servers.
 
